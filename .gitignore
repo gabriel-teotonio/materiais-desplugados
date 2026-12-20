@@ -1,0 +1,13 @@
+# material de terceiros baixado para pesquisa (direitos/licenças variados; ver research/referencias/licencas-e-direitos.md)
+research/fontes-pdf/
+research/referencias/prints/
+research/referencias/imagens-usuario/
+research/visual/amostras/
+research/visual/_tmp/
+research/bncc/texto-extraido/
+# gerados
+__pycache__/
+*.pyc
+**/dist/*_previa/
+.DS_Store
+**/dist/*.html

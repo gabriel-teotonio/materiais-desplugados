@@ -1,0 +1,99 @@
+{% import 'macros.html' as m %}
+{% set P = 'Robô Bit na Pré-escola · Folhas da criança' %}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{{ kit.produto.titulo }} — Folhas da criança</title>
+<style>{{ css }}
+.le{font:600 10pt/1.3 var(--fonte-texto);color:var(--suave);margin:0 0 3mm}
+.le b{color:var(--c-azul)}
+.linha{display:flex;gap:6mm;justify-content:center;margin-bottom:3mm}
+.cx{flex:none;width:40mm;height:40mm;border:.6mm solid var(--tinta);border-radius:4mm;display:flex;align-items:center;justify-content:center;background:#fff;position:relative}
+.cx.lac{border:.55mm dashed var(--c-coral);background:var(--c-coral-t)}
+.cx .n{position:absolute;top:1.5mm;left:2mm;width:7mm;height:7mm;border-radius:50%;background:var(--tinta);color:#fff;font:600 11pt/7mm var(--fonte-titulo);text-align:center}
+.seta{align-self:center;margin:0 -3mm}
+.prog{display:flex;gap:6mm;justify-content:center;align-items:center;margin-top:4mm}
+.rot-prog{font:700 10pt var(--fonte-texto);letter-spacing:.06em;text-transform:uppercase;color:var(--suave);text-align:center;margin-top:5mm}
+.capa{justify-content:space-between}
+.capa h1{font:700 40pt/1.05 var(--fonte-titulo);margin:0 0 4mm;color:var(--tinta)}
+.capa h1 em{font-style:normal;color:var(--c-azul)}
+.capa .sub{font:700 15pt/1.3 var(--fonte-texto);color:var(--suave)}
+.capa .faixa{display:flex;gap:5mm;margin:6mm 0}
+.capa .item{flex:1;border:.5mm solid var(--tinta);border-radius:4mm;padding:3mm 4mm;font:700 11pt/1.25 var(--fonte-texto);background:#fff}
+.capa .item span{display:block;font:600 9.5pt var(--fonte-texto);color:var(--suave);margin-top:1mm}
+</style></head><body class="{{ pb_class }}">
+
+{# ============ CAPA ============ #}
+<section class="page capa">
+  <div>
+    <div class="sel" style="display:inline-block;font:700 9.5pt var(--fonte-texto);letter-spacing:.06em;text-transform:uppercase;padding:2mm 4mm;border-radius:99px;border:.4mm solid var(--c-coral);background:var(--c-coral-t);color:var(--c-coral-ink);margin-bottom:6mm">Folhas da criança · Pré-escola · 5 anos</div>
+    <h1>Robô Bit <em>na Pré-escola</em></h1>
+    <div class="sub">Brincar, ordenar e programar sem tela</div>
+  </div>
+  <div class="centro" style="gap:10mm">
+    {{ grade(3,3,cel=54,robo=(2,0,'N'),meta=(0,2),meta_icone='bateria',obstaculos=[(1,1)]) }}
+  </div>
+  <div>
+    <div class="faixa">
+      <div class="item">4 atividades<span>recortar, colar e jogar</span></div>
+      <div class="item">Sem tela<span>só papel, tesoura e cola</span></div>
+      <div class="item">BNCC Computação<span>{% set todos=[] %}{% for a in kit.atividades %}{% for c in a.codigos_bncc %}{% if c not in todos %}{% if todos.append(c) %}{% endif %}{% endif %}{% endfor %}{% endfor %}{{ todos|join(' · ') }}</span></div>
+    </div>
+    <div class="rod" style="margin-top:0"><span>Imprima 1 folha por criança · Guia do professor em arquivo separado</span><span></span></div>
+  </div>
+</section>
+
+{# ============ A01 ============ #}
+{% macro linha(itens) %}<div class="linha">{% for it in itens %}{% if it %}<div class="cx">{{ icone(it, 30) }}</div>{% else %}<div class="cx lac"></div>{% endif %}{% endfor %}</div>{% endmacro %}
+{% call m.pagina_aluno(1, kit.atividades[0].titulo, bncc=kit.atividades[0].codigos_bncc|join(' · '), produto=P) %}
+  <p class="le"><b>Professor(a) lê:</b> “Olhem o que se repete no jardim do robô. Recorte as figuras e cole a que falta em cada espaço.”</p>
+  <div style="margin-top:6mm">
+    {{ linha(['flor','arvore','flor',None]) }}
+    {{ linha(['estrela','flor','estrela',None]) }}
+    {{ linha(['arvore','estrela','arvore',None]) }}
+  </div>
+  {{ faixa_recorte('Recorte nas linhas tracejadas') }}
+  {{ folha_cartas(cartas_icones(['flor','flor','flor','arvore','arvore','estrela','estrela','estrela'], 36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+
+{# ============ A02 ============ #}
+{% call m.pagina_aluno(2, kit.atividades[1].titulo, bncc=kit.atividades[1].codigos_bncc|join(' · '), produto=P) %}
+  <p class="le"><b>Professor(a) lê:</b> “Para o feijão crescer, o que fazemos primeiro? Recorte as 4 figuras e cole na ordem: primeiro, depois, depois, por último.”</p>
+  <div class="linha" style="margin-top:8mm;gap:1.5mm">
+    {% for i in range(4) %}<div class="cx lac" style="width:38mm;height:38mm"><span class="n">{{ i+1 }}</span></div>{% if not loop.last %}<div class="seta" style="margin:0">{{ comando('direita', 6, cor='roxo') }}</div>{% endif %}{% endfor %}
+  </div>
+  <div class="rot-prog">primeiro &nbsp;→&nbsp; depois &nbsp;→&nbsp; depois &nbsp;→&nbsp; por último</div>
+  {{ faixa_recorte('Recorte as figuras e cole na ordem') }}
+  {{ folha_cartas(cartas_icones(['copo3','copo1','copo4','copo2'], 36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+
+{# ============ A03 ============ #}
+{% call m.pagina_aluno(3, kit.atividades[2].titulo, bncc=kit.atividades[2].codigos_bncc|join(' · '), produto=P) %}
+  <p class="le"><b>Professor(a) lê:</b> “O robô começa aqui e precisa chegar na bateria. Cuidado com a pedra! Cole 4 setas na linha de programa e passe o dedo no caminho. Depois troque de folha com um colega: o caminho dele é igual ou diferente do seu? Os dois chegam na bateria?”</p>
+  <div class="centro" style="gap:4mm;align-items:center"><div class="mini-cima" style="display:flex;flex-direction:column;align-items:center;font:800 9pt var(--fonte-texto);color:var(--suave)">{{ comando('cima', 7) }}cima</div>{{ grade(3,3,cel=27,robo=(2,0,'N'),meta=(0,2),meta_icone='bateria',obstaculos=[(1,1)]) }}</div>
+  <div class="rot-prog" style="margin-top:3mm">Programa do robô</div>
+  <div class="prog" style="margin-top:2mm">{% for i in range(4) %}<div class="cx lac" style="width:40mm;height:40mm"><span class="n">{{ i+1 }}</span></div>{% endfor %}</div>
+  {{ faixa_recorte() }}
+  {{ folha_cartas(cartas_comandos(['cima','cima','cima','direita','direita','direita','baixo','esquerda'], larg=36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+
+{# ============ A04 ============ #}
+{% set estados = [True, True, False, True, False, True] %}
+{% call m.pagina_aluno(4, kit.atividades[3].titulo, bncc=kit.atividades[3].codigos_bncc|join(' · '), produto=P) %}
+  <p class="le"><b>Professor(a) lê:</b> “Olhe cada semáforo: é verdade que está verde? Se está verde, o programa manda andar 1 casa; se está vermelho, manda ficar parado. Cole a carta certa embaixo de cada semáforo (as cartas estão na página seguinte) e, no fim, marque a casa onde o robô parou.”</p>
+  <div style="display:grid;grid-template-columns:repeat(3,48mm);gap:1mm 8mm;justify-content:center">
+    {% for v in estados %}
+    <div style="display:flex;flex-direction:column;align-items:center;gap:1.5mm">
+      {{ icone('semaforo_verde' if v else 'semaforo_vermelho', 30) }}
+      <div class="cx lac" style="width:40mm;height:38mm"></div>
+    </div>{% endfor %}
+  </div>
+  <div class="rot-prog" style="margin-top:6mm">Trilha do robô: marque onde ele parou</div>
+  <div class="linha" style="gap:2mm;margin-top:2mm">
+    {% for c in range(7) %}<div style="width:24mm;height:24mm;border:.6mm solid var(--tinta);border-radius:3mm;display:flex;align-items:center;justify-content:center;position:relative;background:#fff">
+      {% if c == 0 %}{{ robo(18,'E') }}{% else %}<span style="font:600 15pt var(--fonte-titulo);color:var(--suave)">{{ c }}</span>{% endif %}</div>{% endfor %}
+  </div>
+{% endcall %}
+{% call m.pagina_aluno('4', 'Peças da atividade 4: anda e para', bncc=kit.atividades[3].codigos_bncc|join(' · '), produto=P, nome=False, selo='Peças') %}
+  {{ faixa_recorte('Recorte as cartas e use na atividade 4') }}
+  {{ folha_cartas(cartas_comandos([('direita','anda'),('direita','anda'),('direita','anda'),('direita','anda'),('direita','anda'),('fim','para'),('fim','para'),('fim','para')], larg=36), colunas=4, larg=36, gutter=6) }}
+  
+{% endcall %}
+</body></html>

@@ -1,0 +1,25 @@
+(a) Contagem de codigos por prefixo (PDF entre parenteses | JSON):
+    EF01: PDF=  7 JSON=  7  OK
+    EF02: PDF=  6 JSON=  6  OK
+    EF03: PDF=  9 JSON=  9  OK
+    EF04: PDF=  8 JSON=  8  OK
+    EF05: PDF= 11 JSON= 11  OK
+    EF06: PDF= 10 JSON= 10  OK
+    EF07: PDF= 11 JSON= 11  OK
+    EF08: PDF= 11 JSON= 11  OK
+    EF09: PDF= 10 JSON= 10  OK
+    EF15: PDF=  9 JSON=  9  OK
+    EF69: PDF= 12 JSON= 12  OK
+    EI03: PDF= 11 JSON= 11  OK
+    EM13: PDF= 26 JSON= 26  OK
+    total PDF=141 JSON=141
+(b) codigos do JSON ausentes no texto do PDF: nenhum
+(c) codigos do PDF ausentes no JSON: nenhum
+    ocorrencias de codigos fora de parenteses no PDF (referencias cruzadas): nenhuma
+(d) habilidades cujo texto literal NAO foi achado na pagina indicada: nenhuma (141/141 conferidas)
+(e) rotulos de eixo/objeto nao achados na pagina: nenhum
+(f) codigos duplicados no JSON: nenhum
+    anomalias de numeracao/formato (codigo impresso != padrao de 8 caracteres): nenhuma
+    NOTA: EF05CO011 (como impresso no PDF, p.36) normalizado -> EF05CO11
+(g) textos de explicacao/exemplos nao achados na pagina indicada: nenhum (271/271 conferidos)
+RESULTADO GERAL: PASSOU em todas as verificacoes

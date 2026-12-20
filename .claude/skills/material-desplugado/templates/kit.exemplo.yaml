@@ -1,0 +1,108 @@
+# kit.exemplo.yaml — modelo mínimo e VÁLIDO (1º ano). Copie para produtos/<slug>/kit.yaml e adapte.
+# Todos os códigos abaixo foram conferidos com scripts/bncc_lookup.py. Nunca digite código de memória.
+produto:
+  titulo: "Robô Bit: primeiras ordens"
+  slug: robo-bit-1ano
+  etapa: anos-iniciais          # pre-escola | anos-iniciais | anos-finais
+  anos: [1]                     # pré-escola: idades [4, 5]
+  preco_alvo_brl: 14.90
+  formato: "A4 retrato, 1 folha por criança"
+premissas:
+  - "Turma de 25 crianças, 1 tesoura e 1 bastão de cola por criança, aula de 45 min."
+  - "Crianças em alfabetização: instruções curtas, lidas junto com o professor."
+atividades:
+  - id: A01
+    titulo: "Monte a rotina do robô"
+    eixo: pensamento-computacional
+    conceitos: [sequencia, algoritmo]
+    codigos_bncc: [EF01CO02, EF01CO03]
+    justificativa_bncc: "A criança identifica os passos de uma rotina do dia a dia e reorganiza as cartas na ordem correta, exercendo 'identificar e seguir sequências de passos' e 'reorganizar sequências de passos'."
+    objetivo_observavel: "Ordenar 5 cartas de passos da rotina de lavar as mãos e explicar o que acontece se dois passos trocarem de lugar."
+    evidencia: "O professor vê a fila de 5 cartas coladas na ordem correta e ouve a criança justificar a ordem com 'primeiro/depois/por último'."
+    decisao_computacional: "Decidir qual passo vem antes de qual, testando a ordem lendo em voz alta como o robô executaria."
+    mecanica_principal: ordenar_sequencia
+    manipulativos: {recortar: true, montar: false, colar: true, jogo: false, corporal: false}
+    peca_min_mm: 38
+    versao_sem_recorte: "Cartas já recortadas e plastificadas pelo professor; a criança ordena sobre a mesa sem colar."
+    nao_depende_so_de_cor: true
+    usa_tela: false
+    tempo_min: 12
+    materiais: [tesoura sem ponta, cola, 1 folha por criança]
+    origem: original
+  - id: A02
+    titulo: "Leve o robô até a bateria"
+    eixo: pensamento-computacional
+    conceitos: [algoritmo, localizacao_espacial]
+    codigos_bncc: [EF15CO02]
+    justificativa_bncc: "A criança constrói e simula um algoritmo (sequência de setas) que resolve um problema simples: levar o robô à bateria desviando de pedras."
+    objetivo_observavel: "Montar uma sequência de até 6 cartas de seta que leve o robô até a bateria sem bater nas pedras e executá-la com o dedo, passo a passo."
+    evidencia: "O professor vê as cartas coladas e a criança percorrendo a grade com o dedo, corrigindo-se quando 'bate' numa pedra."
+    decisao_computacional: "Prever o caminho e escolher a direção de cada passo, evitando os obstáculos."
+    mecanica_principal: grade_programacao
+    manipulativos: {recortar: true, montar: false, colar: true, jogo: true, corporal: false}
+    peca_min_mm: 30
+    versao_sem_recorte: "Cartas de seta em papel cartão reutilizáveis, colocadas sobre a grade sem colar."
+    nao_depende_so_de_cor: true
+    usa_tela: false
+    tempo_min: 13
+    materiais: [tesoura sem ponta, cola, 1 folha por criança]
+    origem: original
+    grade:
+      linhas: 4
+      colunas: 4
+      modo: absoluto
+      inicio: [3, 0, N]
+      meta: [0, 3]
+      obstaculos: [[1, 1], [2, 2]]
+      gabarito: [cima, cima, cima, direita, direita, direita]
+      otimo: true
+      max_comandos: 8
+      pecas: {cima: 4, direita: 4, baixo: 1, esquerda: 1}
+  - id: A03
+    titulo: "O robô com defeito"
+    eixo: pensamento-computacional
+    conceitos: [depuracao, sequencia]
+    codigos_bncc: [EF15CO02]
+    justificativa_bncc: "Ao simular um algoritmo com erro e corrigi-lo, a criança exerce 'construir e simular algoritmos' que resolvam o problema."
+    objetivo_observavel: "Corrigir um programa de 4 setas que não leva o robô à bateria, trocando a carta errada, e testar a correção."
+    evidencia: "O professor vê a carta trocada e ouve a criança dizer em que passo o robô errou e por quê."
+    decisao_computacional: "Simular o programa, localizar o passo em que o robô sai do caminho e escolher a carta que o corrige."
+    mecanica_principal: depurar_programa
+    manipulativos: {recortar: true, montar: false, colar: true, jogo: false, corporal: false}
+    peca_min_mm: 30
+    versao_sem_recorte: "Cartas soltas já recortadas; a criança troca a carta sobre a mesa."
+    nao_depende_so_de_cor: true
+    usa_tela: false
+    tempo_min: 20
+    materiais: [tesoura sem ponta, cola, 1 folha por criança]
+    origem: original
+    grade:
+      linhas: 4
+      colunas: 4
+      modo: absoluto
+      inicio: [3, 0, N]
+      meta: [1, 2]
+      obstaculos: [[2, 1], [0, 3]]
+      depuracao:
+        com_erro: [cima, cima, cima, direita]
+        corrigido: [cima, cima, direita, direita]
+        n_erros: 1                 # nº de cartas erradas (o solver confere com a diferença real)
+      gabarito: [cima, cima, direita, direita]
+      max_comandos: 6
+      pecas: {cima: 3, direita: 3}
+planos:
+  - id: P01
+    titulo: "Aula 1 — O robô só faz o que mandamos"
+    atividade_ids: [A01, A02]
+    duracao_min: 45
+    objetivos: ["Ordenar passos de uma rotina", "Montar um algoritmo de setas para levar o robô à meta"]
+    materiais: [tesoura sem ponta, cola, folhas A01 e A02 impressas, 1 cartão de seta grande para a roda]
+    preparacao: "Imprimir 1 folha de A01 e 1 de A02 por criança (10 min). Recortar as cartas da versão sem recorte, se for usar."
+    roteiro:
+      - {min: 8, etapa: abertura, o_que: "Brincadeira 'Robô Bit' em roda: um aluno é o robô e só obedece a ordens exatas dadas pela turma."}
+      - {min: 25, etapa: desenvolvimento, o_que: "A01 (recortar e ordenar a rotina) e A02 em duplas: uma programa, a outra executa com o dedo."}
+      - {min: 8, etapa: sistematizacao, o_que: "Roda de conversa: o que acontece se a ordem muda? Onde o robô errou?"}
+      - {min: 4, etapa: encerramento, o_que: "Cada criança mostra uma carta e diz 'primeiro, depois, por último'."}
+    perguntas_mediadoras: ["O robô entende 'vai para lá'? Por quê?", "O que muda se a primeira carta for outra?", "Como você descobriu o erro?"]
+    adaptacoes: ["Sem recorte: cartas prontas.", "Menos desafio: grade com 1 pedra.", "Mais desafio: chegar com o menor número de cartas."]
+    avaliacao: "Rubrica de 3 níveis: ordena com ajuda / ordena sozinha / ordena e justifica."

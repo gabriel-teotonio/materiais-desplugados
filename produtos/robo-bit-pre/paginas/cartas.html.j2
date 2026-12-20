@@ -1,0 +1,20 @@
+{% import 'macros.html' as m %}
+{% set P = 'Robô Bit na Pré-escola · Cartas reutilizáveis' %}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cartas reutilizáveis</title><style>{{ css }}</style></head><body class="{{ pb_class }}">
+{% call m.pagina_aluno('A1', 'Cartas do jardim', bncc='EI03CO01', produto=P, nome=False, selo='1 conjunto por grupo') %}
+  {{ faixa_recorte('Imprima em cartão, recorte e plastifique') }}
+  {{ folha_cartas(cartas_icones(['flor','flor','flor','arvore','arvore','estrela','estrela','estrela'], 36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+{% call m.pagina_aluno('A2', 'Cartas do feijãozinho', bncc='EI03CO02', produto=P, nome=False, selo='1 conjunto por grupo') %}
+  {{ faixa_recorte() }}
+  {{ folha_cartas(cartas_icones(['copo1','copo2','copo3','copo4'], 36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+{% call m.pagina_aluno('A3', 'Cartas de seta', bncc='EI03CO03 · EI03CO04', produto=P, nome=False, selo='1 conjunto por grupo') %}
+  {{ faixa_recorte() }}
+  {{ folha_cartas(cartas_comandos(['cima','cima','cima','direita','direita','direita','baixo','esquerda'], larg=36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+{% call m.pagina_aluno('A4', 'Cartas anda e para', bncc='EI03CO06', produto=P, nome=False, selo='1 conjunto por grupo') %}
+  {{ faixa_recorte() }}
+  {{ folha_cartas(cartas_comandos([('direita','anda'),('direita','anda'),('direita','anda'),('direita','anda'),('direita','anda'),('fim','para'),('fim','para'),('fim','para')], larg=36), colunas=4, larg=36, gutter=6) }}
+{% endcall %}
+</body></html>

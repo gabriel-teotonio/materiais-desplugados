@@ -1,0 +1,98 @@
+# regras.yaml — vocabulário controlado e limites usados por scripts/validar_kit.py.
+# Edite aqui (não no código) quando a pesquisa pedagógica mandar ajustar.
+etapas: [pre-escola, anos-iniciais, anos-finais]
+# "anos" aceitos no kit.yaml por etapa (pré-escola: idade em anos)
+anos_por_etapa:
+  pre-escola: [4, 5]
+  anos-iniciais: [1, 2, 3, 4, 5]
+  anos-finais: [6, 7, 8, 9]
+eixos: [pensamento-computacional, mundo-digital, cultura-digital]
+
+conceitos:
+  - sequencia
+  - algoritmo
+  - repeticao
+  - condicional
+  - evento
+  - depuracao
+  - decomposicao
+  - padroes
+  - abstracao
+  - logica
+  - classificacao
+  - localizacao_espacial
+  - representacao_de_dados
+  - codificacao_binaria
+  - simulacao
+  - paralelismo
+  - automacao_robotica
+  - hardware_software
+  - entrada_saida
+  - redes_internet
+  - armazenamento
+  - seguranca_privacidade
+  - cidadania_digital
+  - impacto_tecnologia
+
+# mecânicas aceitas como "principal" da atividade
+mecanicas:
+  - robo_humano            # corpo: a criança/turma é o robô
+  - cartas_comando         # sequências de cartas recortadas
+  - grade_programacao      # robô em grade/tapete com comandos
+  - trilha_montagem        # recortar e colar/encaixar peças para montar caminho
+  - ordenar_sequencia      # recortar e ordenar passos (receita, rotina, algoritmo)
+  - depurar_programa       # achar e consertar erro
+  - jogo_cartas
+  - jogo_tabuleiro
+  - classificar_recortar   # separar/agrupar peças por critério
+  - codificar_decodificar  # binário, pixel art, código secreto
+  - quebra_cabeca_logico
+  - dramatizacao
+  - construir_manipulativo # montar objeto de papel (robô, dado de comandos, dobradura)
+  - padroes_com_pecas
+  - mapa_caminho
+  - circuito_ou_hardware_papel
+  - debate_dirigido        # cidadania digital: situação-problema com cartas de cena
+
+# mecânicas que NÃO podem ser a atividade principal (só apoio)
+mecanicas_proibidas_como_principal: [cobrir_pontilhado, pintar, ligar_pontos, tracejar, copiar_palavra, caca_palavras, colorir_desenho]
+
+# verbos de objetivo: o primeiro verbo do objetivo observável precisa estar em "aceitos"
+verbos_aceitos: [identificar, ordenar, sequenciar, montar, construir, comparar, classificar, agrupar, representar, executar,
+  simular, corrigir, depurar, criar, explicar, justificar, relacionar, localizar, descrever, decompor, codificar, decodificar,
+  registrar, testar, planejar, programar, organizar, reconhecer, completar, escolher, separar, nomear, contar, prever,
+  dramatizar, ensinar, apontar, selecionar, associar, traçar, inventar, formular, analisar, avaliar, distinguir, conectar]
+verbos_proibidos: [entender, saber, conhecer, compreender, aprender, apreciar, valorizar, gostar, familiarizar-se, interessar-se]
+
+manipulativos:
+  # fração mínima de atividades com mão na massa (recortar/montar/jogo/corporal)
+  min_mao_na_massa: 0.8
+  # fração mínima com RECORTE ou MONTAGEM de peças que a criança usa na própria atividade
+  min_recorte_ou_montagem: 0.5
+  min_atividades_com_jogo: 1
+
+kit:
+  min_atividades: 3
+  max_atividades: 40
+  tempo_min_por_atividade: [10, 60]
+
+# limites cognitivos/motores por etapa — [PRÁTICA COMUM, sem fonte na literatura aberta pesquisada; validar com professores/crianças reais]; ajuste conforme research/bncc/progressao-pedagogica.md
+limites_por_etapa:
+  pre-escola:
+    grade_max: [4, 4]
+    passos_max_sequencia: 5
+    peca_min_mm: 35          # menor lado de peça recortável
+    texto_lido_pela_crianca: false   # crianças não alfabetizadas: instruções vão para o professor; ícones/imagens para a criança
+    comandos_max: 4
+  anos-iniciais:
+    grade_max: [6, 6]
+    passos_max_sequencia: 10
+    peca_min_mm: 25
+    texto_lido_pela_crianca: true
+    comandos_max: 7
+  anos-finais:
+    grade_max: [10, 10]
+    passos_max_sequencia: 20
+    peca_min_mm: 18
+    texto_lido_pela_crianca: true
+    comandos_max: 12

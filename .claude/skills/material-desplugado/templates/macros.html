@@ -1,0 +1,28 @@
+{# macros.html — estrutura comum de páginas. Uso:
+   {% import 'macros.html' as m %}
+   {% call m.pagina_aluno(1, 'Leve o robô até a estrela', bncc='EF01CO02', produto='Nome do kit', nome=True) %} ... {% endcall %}
+   {% call m.pagina_professor('1', 'Plano de aula: ...', bncc='EF01CO02', produto='Nome do kit') %} ... {% endcall %}
+#}
+{% macro pagina_aluno(num, titulo, bncc='', produto='', nome=True, selo='Para a criança', pagina='') %}
+<section class="page">
+  <div class="cab"><div class="num">{{ num }}</div><h1>{{ titulo }}</h1>{% if selo %}<div class="sel">{{ selo }}</div>{% endif %}</div>
+  {% if nome %}<div class="nome"><span>Nome:</span><span class="curto">Data:</span></div>{% endif %}
+  {{ caller() }}
+  <div class="rod"><span>{{ produto }}</span><span class="bncc">{{ bncc }}</span></div>
+</section>
+{% endmacro %}
+
+{% macro pagina_professor(num, titulo, bncc='', produto='', selo='Para o professor') %}
+<section class="page prof">
+  <div class="cab"><div class="num" style="background:var(--c-roxo-ink)">{{ num }}</div><h1>{{ titulo }}</h1>
+    {% if selo %}<div class="sel" style="background:var(--c-roxo-t);color:var(--c-roxo-ink);border-color:var(--c-roxo)">{{ selo }}</div>{% endif %}</div>
+  {{ caller() }}
+  <div class="rod"><span>{{ produto }}</span><span class="bncc" style="color:var(--c-roxo-ink)">{{ bncc }}</span></div>
+</section>
+{% endmacro %}
+
+{% macro so_professor(titulo='Só para o professor') %}
+<div class="so-professor"><h4>{{ titulo }}</h4>{{ caller() }}</div>
+{% endmacro %}
+
+{% macro dica() %}<div class="dica">{{ caller() }}</div>{% endmacro %}

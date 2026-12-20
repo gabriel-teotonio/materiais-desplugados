@@ -1,0 +1,91 @@
+/* base.css — sistema de impressão A4 para materiais desplugados.
+   Variáveis {{ fonts }} são injetadas pelo build_pdf.py (Jinja). Unidades em mm. */
+@font-face{font-family:'Fredoka';src:url('{{ fonts }}/fredoka/Fredoka-Variable.ttf');font-weight:300 700;font-style:normal}
+@font-face{font-family:'Nunito';src:url('{{ fonts }}/nunito/Nunito-Variable.ttf');font-weight:200 1000;font-style:normal}
+@font-face{font-family:'Nunito';src:url('{{ fonts }}/nunito/Nunito-Italic-Variable.ttf');font-weight:200 1000;font-style:italic}
+@font-face{font-family:'Andika';src:url('{{ fonts }}/andika/Andika-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'Andika';src:url('{{ fonts }}/andika/Andika-Bold.ttf');font-weight:700;font-style:normal}
+@font-face{font-family:'Andika';src:url('{{ fonts }}/andika/Andika-Italic.ttf');font-weight:400;font-style:italic}
+
+:root{
+  --tinta:#1F2A44;        /* texto e contornos */
+  --suave:#4F5870;        /* texto secundário */
+  --corte:#6B7280;        /* linha de corte */
+  --papel:#FFFFFF;
+  --creme:#FFF8EC;
+  /* AMBAR: só preenchimento (contraste 1,87), nunca texto/linha fina. TEAL: só interface, NÃO é cor de comando (tritanopia).
+   paleta de comandos: nunca depender só da cor (cada comando também tem forma/ícone) */
+  --c-teal:#0E8A80; --c-teal-ink:#0B6F68; /* ink = cor para TEXTO pequeno (>=4,5:1) */  --c-teal-t:#DDF3F0;
+  --c-coral:#E8553F; --c-coral-ink:#B13A2B; --c-coral-t:#FDE4E0;
+  --c-ambar:#F4B223; --c-ambar-t:#FDF1CF;
+  --c-azul:#2457C5;  --c-azul-t:#DEE8FB;
+  --c-roxo:#A98BE0; --c-roxo-ink:#5B3C94;  --c-roxo-t:#EBE2F7;
+  --c-verde:#1F7A4D; --c-verde-t:#DCF1E4;
+  --c-robo:var(--c-teal);
+  --grade:#AEB6C6;
+  --fonte-titulo:'Fredoka','Nunito',sans-serif;
+  --fonte-texto:'Nunito','Andika',sans-serif;
+  --fonte-crianca:'Andika','Nunito',sans-serif;   /* texto lido pela criança (letra de alfabetização) */
+}
+/* modo econômico (preto e branco / traço): troca a paleta por cinzas e remove fundos */
+body.pb{
+  /* tons de cinza DISTINTOS (claro/médio/escuro) para figuras não virarem massas iguais */
+  --c-teal:#555;--c-teal-t:#fff;--c-coral:#B0B0B0;--c-coral-t:#fff;--c-ambar:#DADADA;--c-ambar-t:#fff;
+  --c-azul:#444;--c-azul-t:#fff;--c-roxo:#C4C4C4;--c-roxo-t:#fff;--c-verde:#6A6A6A;--c-verde-t:#fff;--creme:#fff;--c-robo:#DADADA;
+  --c-teal-ink:#333;--c-coral-ink:#333;--c-roxo-ink:#333;
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;color:var(--tinta);font-family:var(--fonte-texto);
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;page-break-after:always;
+  padding:12mm 14mm 14mm 14mm;display:flex;flex-direction:column}
+.page:last-child{break-after:auto;page-break-after:auto}
+.page.paisagem{width:297mm;height:210mm}
+
+/* cabeçalho / rodapé */
+.cab{display:flex;align-items:center;gap:4mm;margin-bottom:5mm}
+.cab .num{flex:none;min-width:11mm;height:11mm;border-radius:3.5mm;background:var(--c-teal);color:#fff;
+  font:600 17pt/11mm var(--fonte-titulo);text-align:center;padding:0 2mm}
+.cab h1{margin:0;font:600 19pt/1.1 var(--fonte-titulo);color:var(--tinta);flex:1}
+.cab .sel{flex:none;font:700 8.5pt/1 var(--fonte-texto);letter-spacing:.04em;text-transform:uppercase;
+  padding:1.6mm 3mm;border-radius:99px;background:var(--c-coral-t);color:var(--c-coral-ink);border:.3mm solid var(--c-coral)}
+.nome{display:flex;gap:6mm;font:600 10.5pt var(--fonte-texto);color:var(--suave);margin-bottom:4mm}
+.nome span{flex:1;border-bottom:.35mm solid var(--suave);padding-bottom:.5mm;white-space:nowrap}
+.nome span.curto{flex:.45}
+.rod{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;
+  font:600 8pt/1.2 var(--fonte-texto);color:var(--suave);padding-top:3mm}
+.rod .bncc{font-weight:800;color:var(--c-teal-ink);letter-spacing:.02em}
+
+/* texto */
+.instr{font:600 13.5pt/1.35 var(--fonte-crianca);margin:0 0 4mm}
+.instr b{color:var(--c-teal-ink)}
+.dica{border-left:1.2mm solid var(--c-ambar);background:var(--c-ambar-t);padding:2.5mm 4mm;border-radius:0 3mm 3mm 0;
+  font:600 10.5pt/1.35 var(--fonte-texto);margin:3mm 0}
+.caixa{border:.5mm solid var(--tinta);border-radius:4mm;padding:4mm 5mm}
+.caixa.tracejada{border-style:dashed;border-color:var(--corte)}
+.bloco{background:var(--creme);border-radius:4mm;padding:4mm 5mm}
+
+/* ===== recorte ===== */
+.recorte-faixa{display:flex;align-items:center;gap:2mm;margin:4mm 0 3mm;font:700 8.5pt var(--fonte-texto);color:var(--corte);text-transform:uppercase;letter-spacing:.06em}
+.recorte-faixa::before,.recorte-faixa::after{content:"";flex:1;border-top:.45mm dashed var(--corte)}
+.cartas{display:grid;gap:var(--gutter,5mm);justify-content:center}
+.carta{position:relative;border:.45mm dashed var(--corte);border-radius:2.5mm;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;background:#fff;overflow:hidden;break-inside:avoid}
+.carta.solida{border-style:solid;border-width:.8mm;border-radius:3.5mm}
+.carta .rot{font:700 9pt/1.1 var(--fonte-texto);text-align:center;margin-top:1.2mm;color:var(--tinta)}
+.carta .canto{position:absolute;top:1.6mm;left:2.2mm;font:700 8pt var(--fonte-texto);color:var(--suave)}
+.carta svg{display:block}
+.tesoura{position:absolute;top:-.1mm;left:6mm;width:5mm;height:5mm;background:#fff}
+.dobra-linha{border-top:.45mm dashed var(--corte);border-image:repeating-linear-gradient(90deg,var(--corte) 0 4mm,transparent 4mm 5mm,var(--corte) 5mm 5.8mm,transparent 5.8mm 6.8mm) 1}
+
+/* grade e tabuleiros */
+.centro{display:flex;justify-content:center;align-items:center}
+.lado-a-lado{display:flex;gap:6mm;align-items:flex-start}
+.tabela-checagem{width:100%;border-collapse:collapse;font:600 10pt var(--fonte-texto)}
+.tabela-checagem td,.tabela-checagem th{border:.35mm solid var(--grade);padding:2mm 3mm;text-align:left}
+.tabela-checagem th{background:var(--c-teal-t)}
+/* lacuna para colar (peça recortada) */
+.lacuna{display:inline-block;border:.5mm dashed var(--c-coral);border-radius:2mm;background:var(--c-coral-t)}
+.so-professor{border:.6mm solid var(--c-roxo);background:var(--c-roxo-t);border-radius:4mm;padding:3mm 5mm}
+.so-professor h4{margin:0 0 1.5mm;font:700 9pt var(--fonte-texto);color:var(--c-roxo);text-transform:uppercase;letter-spacing:.06em}

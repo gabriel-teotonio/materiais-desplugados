@@ -1,0 +1,352 @@
+produto:
+  titulo: 'Robô Bit na Pré-escola: brincar, ordenar e programar sem tela'
+  slug: robo-bit-pre
+  etapa: pre-escola
+  anos:
+  - 5
+  preco_alvo_brl: 14.9
+  formato: A4 retrato; 1 folha da criança por atividade + guia do professor
+premissas:
+- Turma de 20 crianças de 5 anos, 1 tesoura sem ponta e 1 bastão de cola por criança, aulas de 40 a 45 min (cada
+  aula pode ser dividida em duas sessões de ~20 min).
+- 'Crianças ainda não alfabetizadas: a folha da criança usa pictogramas; as instruções são lidas pelo professor
+  (texto vai na folha do professor).'
+- Sem tela, em linha com a Res. CNE/CEB 2/2025 (Art. 32, §1º, III), que inclui a computação desplugada no currículo
+  da Educação Infantil.
+- 'Limites de grade/passos/peças são prática comum (sem estudo aberto): validar com crianças reais.'
+- Peças vêm em tiras pré-separadas pelo professor (corte reto em faixas, 10 min por turma); a criança separa e usa
+  as cartas. Recorte livre é opcional (motricidade).
+- Este kit piloto cobre só o eixo Pensamento Computacional; Mundo Digital e Cultura Digital ficam para outro kit.
+- 'Arquivos: folhas da criança (cor e P&B), guia do professor e ''cartas reutilizáveis'' (4 folhas com 1 conjunto
+  de cartas por grupo de 4 crianças, para imprimir em cartão e plastificar: a versão sem recorte).'
+atividades:
+- id: A01
+  titulo: 'O jardim do robô: continue o padrão'
+  eixo: pensamento-computacional
+  conceitos:
+  - padroes
+  - sequencia
+  codigos_bncc:
+  - EI03CO01
+  justificativa_bncc: A criança reconhece o padrão de repetição em sequências de desenhos (e o executa em movimentos
+    e sons na roda), exatamente a operação de EI03CO01.
+  objetivo_observavel: Completar 3 fileiras de padrão com repetição colando a figura que falta, e dizer em voz alta
+    'o que repete'.
+  evidencia: 'O professor vê a figura certa colada em cada lacuna e ouve a criança DIZER o padrão (ex.: ''flor,
+    árvore, flor, árvore...''); avaliar uma amostra de 5 crianças por aula.'
+  decisao_computacional: Prever qual figura vem depois a partir da repetição observada (1 ciclo e meio mostrado
+    em cada fileira).
+  mecanica_principal: padroes_com_pecas
+  manipulativos:
+    recortar: true
+    montar: false
+    colar: true
+    jogo: false
+    corporal: true
+  peca_min_mm: 36
+  versao_sem_recorte: Figuras prontas em papel cartão para encaixar sobre a folha, sem colar.
+  nao_depende_so_de_cor: true
+  usa_tela: false
+  tempo_min: 15
+  materiais:
+  - tesoura sem ponta
+  - cola
+  - 1 folha por criança
+  origem: original
+- id: A02
+  titulo: 'A receita do feijãozinho: o que vem primeiro?'
+  eixo: pensamento-computacional
+  conceitos:
+  - sequencia
+  codigos_bncc:
+  - EI03CO02
+  justificativa_bncc: A criança expressa as etapas do plantio do feijão de forma ordenada, organizando e narrando
+    os passos, operação de EI03CO02.
+  objetivo_observavel: Ordenar 4 cartas do plantio do feijão e contar cada etapa com 'primeiro, depois, depois,
+    por último'.
+  evidencia: O professor vê as 4 cartas coladas em ordem e ouve a criança NARRAR a sequência apontando cada carta
+    ('primeiro..., depois..., por último...').
+  decisao_computacional: Decidir qual etapa precisa vir antes de qual, testando 'se eu trocar, o feijão cresce?'.
+  mecanica_principal: ordenar_sequencia
+  manipulativos:
+    recortar: true
+    montar: false
+    colar: true
+    jogo: false
+    corporal: false
+  peca_min_mm: 36
+  versao_sem_recorte: Cartas já recortadas e plastificadas; a criança ordena sobre a mesa sem colar.
+  nao_depende_so_de_cor: true
+  usa_tela: false
+  tempo_min: 15
+  materiais:
+  - tesoura sem ponta
+  - cola
+  - 1 folha por criança
+  - feijão e algodão para plantar de verdade (opcional)
+  origem: original
+- id: A03
+  titulo: Leve o robô até a bateria
+  eixo: pensamento-computacional
+  conceitos:
+  - algoritmo
+  - localizacao_espacial
+  codigos_bncc:
+  - EI03CO03
+  - EI03CO04
+  - EI03CO05
+  justificativa_bncc: A criança experimenta a execução de um algoritmo com cartas de seta (CO03), representa com
+    setas o caminho que resolve o problema 'levar o robô à bateria' (CO04) e compara os dois caminhos de mesmo tamanho
+    possíveis (CO05, 'comparar soluções algorítmicas para resolver um mesmo problema').
+  objetivo_observavel: Montar com 4 cartas de seta um caminho que leve o robô até a bateria desviando da pedra,
+    executá-lo com o dedo e comparar com o caminho de um colega.
+  evidencia: O professor vê as 4 cartas coladas e a criança percorrendo a grade com o dedo; ouve a criança dizer
+    se o caminho do colega é igual ou diferente do dela e se também chega.
+  decisao_computacional: Escolher a direção de cada passo prevendo o caminho e evitando a pedra.
+  mecanica_principal: grade_programacao
+  manipulativos:
+    recortar: true
+    montar: false
+    colar: true
+    jogo: true
+    corporal: true
+  peca_min_mm: 36
+  versao_sem_recorte: Cartas de seta em papel cartão reutilizáveis colocadas sobre a linha de programa, sem colar;
+    ou o tapete de giz no chão da sala.
+  nao_depende_so_de_cor: true
+  usa_tela: false
+  tempo_min: 25
+  materiais:
+  - tesoura sem ponta
+  - cola
+  - 1 folha por criança
+  origem: original
+  grade:
+    linhas: 3
+    colunas: 3
+    modo: absoluto
+    inicio:
+    - 2
+    - 0
+    - N
+    meta:
+    - 0
+    - 2
+    obstaculos:
+    - - 1
+      - 1
+    gabarito:
+    - cima
+    - cima
+    - direita
+    - direita
+    otimo: true
+    max_comandos: 4
+    pecas:
+      cima: 3
+      direita: 3
+      baixo: 1
+      esquerda: 1
+    depuracao:
+      com_erro:
+      - cima
+      - cima
+      - direita
+      - cima
+      corrigido:
+      - cima
+      - cima
+      - direita
+      - direita
+      n_erros: 1
+    gabarito_alternativo:
+    - direita
+    - direita
+    - cima
+    - cima
+  acessibilidade:
+  - cada seta tem forma própria
+  - peças grandes
+  - versão sem recorte
+  - na grade do chão, marcar a parede do quadro como 'cima' (referencial fixo)
+- id: A04
+  titulo: Verde anda, vermelho fica
+  eixo: pensamento-computacional
+  conceitos:
+  - condicional
+  - logica
+  codigos_bncc:
+  - EI03CO06
+  justificativa_bncc: Em cada semáforo a criança verifica um de dois estados (é verdade que está verde? sim/não)
+    e escolhe a ação correspondente, simulando as decisões em dois estados de EI03CO06 e descobrindo o resultado
+    da sequência de decisões.
+  objetivo_observavel: Escolher a carta 'anda' ou 'para' para cada um dos 6 semáforos da trilha e marcar a casa
+    onde o robô termina, explicando 'se está verde, anda 1 casa; se está vermelho, fica parado'.
+  evidencia: O professor vê as 6 cartas coladas e a casa final marcada (casa 4) e ouve a criança dizer 'se verde,
+    anda 1 casa; se vermelho, fica parado'.
+  decisao_computacional: 'Verificar o estado de cada semáforo (verdadeiro/falso: ''está verde?'') e decidir se o
+    robô anda ou fica, para prever a casa final.'
+  mecanica_principal: jogo_cartas
+  manipulativos:
+    recortar: true
+    montar: false
+    colar: true
+    jogo: true
+    corporal: true
+  peca_min_mm: 36
+  versao_sem_recorte: Cartas 'anda' e 'para' em papel cartão levantadas pela criança (sem colar) no jogo da roda.
+  nao_depende_so_de_cor: true
+  usa_tela: false
+  tempo_min: 20
+  materiais:
+  - tesoura sem ponta
+  - cola
+  - 1 folha por criança
+  - caneta ou giz de cera para marcar a casa final
+  origem: original
+  acessibilidade:
+  - luz verde marcada com ✓ e posição de baixo; luz vermelha com barra e posição de cima
+  - cartas 'anda' (seta) e 'para' (quadrado) com formas diferentes
+  - funciona em P&B
+  semaforos:
+    estados:
+    - verde
+    - verde
+    - vermelho
+    - verde
+    - vermelho
+    - verde
+    casa_final: 4
+    casas: 7
+    pecas:
+      anda: 5
+      para: 3
+planos:
+- id: P01
+  titulo: Aula 1 — O jardim e a receita (padrões e sequência)
+  atividade_ids:
+  - A01
+  - A02
+  duracao_min: 45
+  objetivos:
+  - Completar padrões de repetição e dizer o que repete
+  - Ordenar as etapas do plantio do feijão narrando primeiro/depois/por último
+  materiais:
+  - folhas A01 e A02 (1 por criança)
+  - tesoura sem ponta
+  - cola
+  preparacao: Imprimir 1 folha de A01 e 1 de A02 por criança (8 min). Cortar as folhas em tiras separando as fileiras
+    de cartas (10 min por turma); para a versão sem recorte, recortar e plastificar as cartas na véspera (15 min).
+  roteiro:
+  - min: 8
+    etapa: abertura
+    o_que: 'Roda: o professor faz um padrão de movimentos e sons (palma, pé, palma, pé...) e a turma continua. ''Quem
+      escreve o programa decide o que se repete.'''
+  - min: 15
+    etapa: desenvolvimento
+    o_que: 'A01: separar as figuras e completar as 3 fileiras do jardim; cada criança diz o padrão para um colega.'
+  - min: 15
+    etapa: desenvolvimento
+    o_que: 'A02: separar as 4 cartas do feijão e colar na ordem; contar com ''primeiro, depois, depois, por último''.
+      Alternar corpo e mesa: levantar e mostrar a ordem com os braços.'
+  - min: 7
+    etapa: sistematizacao
+    o_que: 'Roda: ''O que repete no jardim?'' ''O broto pode aparecer antes do feijão? Por quê?'' Ligar as duas
+      atividades: ''repete'' e ''primeiro/depois''.'
+  perguntas_mediadoras:
+  - O que repete no seu jardim?
+  - Qual figura vem depois? Como você sabe?
+  - O broto pode aparecer antes do feijão? Por quê?
+  adaptacoes:
+  - 'Sem recorte (arquivo ''Cartas reutilizáveis''): figuras prontas em cartão, encaixadas sem colar.'
+  - 'Motricidade fina reduzida: a criança aponta e o colega cola, ou arrasta cartas sobre a mesa.'
+  - 'Menos desafio: padrão de 2 figuras com 1 lacuna.'
+  - 'Mais desafio: inventar um padrão para o colega continuar.'
+  - 'Duas sessões de ~20 min: A01 em uma, A02 em outra.'
+  avaliacao: 'Observação por amostra (5 crianças por aula, em rodízio) em 3 níveis: continua o padrão com ajuda
+    / sozinha / sozinha e diz a regra. Ordena a sequência com ajuda / sozinha / sozinha e narra.'
+- id: P02
+  titulo: Aula 2 — O robô só faz o que a ordem manda (algoritmo)
+  atividade_ids:
+  - A03
+  duracao_min: 45
+  objetivos:
+  - Montar um algoritmo de setas para levar o robô à meta
+  - Comparar dois caminhos e consertar um programa com defeito
+  materiais:
+  - folha A03 (1 por criança)
+  - tesoura sem ponta
+  - cola
+  - fita crepe para grade 3x3 no chão
+  - 1 programa com defeito desenhado no quadro
+  preparacao: Imprimir 1 folha de A03 por criança (4 min); cortar em tiras (5 min). Marcar grade 3x3 no chão com
+    fita crepe e indicar com um cartaz qual lado é 'cima' (a parede do quadro) (5 min).
+  roteiro:
+  - min: 8
+    etapa: abertura
+    o_que: 'Corpo: em trios, uma criança é o robô Bit numa grade de fita no chão (uma grade por grupo de 3 trios;
+      se faltar espaço, usar o dedo na grade da folha); as outras dão as ordens (cima, direita...) tendo como referência
+      o cartaz de ''cima'' (a parede do quadro) e uma fita colorida colada no lado ''direita''. Trocar de papel.'
+  - min: 25
+    etapa: desenvolvimento
+    o_que: 'A03: separar as cartas, colar 4 setas na linha de programa e executar com o dedo; trocar de folha com
+      o colega e comparar os caminhos.'
+  - min: 8
+    etapa: sistematizacao
+    o_que: 'Programa com defeito no quadro (cima, cima, direita, cima): a turma descobre o que acontece e qual carta
+      trocar.'
+  - min: 4
+    etapa: encerramento
+    o_que: 'Roda: ''Tem outro caminho do mesmo tamanho?'' ''Quem escreve o programa precisa dizer cada passo?'''
+  perguntas_mediadoras:
+  - Para onde vai o robô se a primeira carta for outra?
+  - Tem outro caminho com o mesmo número de setas?
+  - Qual carta precisa trocar para o programa funcionar?
+  adaptacoes:
+  - 'Sem recorte (arquivo ''Cartas reutilizáveis''): cartas em cartão sobre a linha de programa.'
+  - 'Cadeira de rodas/mobilidade: usar o dedo na folha ou uma grade de mesa em vez da grade do chão.'
+  - 'Menos desafio: grade sem pedra.'
+  - 'Mais desafio: criar um programa com defeito para o colega consertar.'
+  avaliacao: 'Observação por amostra (5 crianças por aula, em rodízio) em 3 níveis: monta o caminho com ajuda /
+    sozinha / sozinha e mostra outro caminho. Aponta o passo errado do programa com defeito com ajuda / sozinha.'
+- id: P03
+  titulo: Aula 3 — Se está verde, anda (decisões em dois estados)
+  atividade_ids:
+  - A04
+  duracao_min: 40
+  objetivos:
+  - Decidir entre duas ações a partir de dois estados (verde/vermelho)
+  - Prever onde o robô termina depois de uma sequência de decisões
+  materiais:
+  - folha A04 e folha de peças da A04 (1 jogo por criança, impressas só na frente)
+  - tesoura sem ponta
+  - cola
+  - giz de cera ou caneta para marcar a casa final
+  preparacao: Imprimir as páginas da atividade 4 (folha e peças) por criança, só na frente (4 min); cortar em tiras
+    (5 min). Reservar espaço livre para a brincadeira (3 min).
+  roteiro:
+  - min: 8
+    etapa: abertura
+    o_que: '''Batatinha frita 1, 2, 3'': a turma anda no verde e congela no vermelho. Depois o professor pergunta
+      em cada rodada: ''É verdade que está verde?'''
+  - min: 20
+    etapa: desenvolvimento
+    o_que: 'A04: separar as cartas ''anda'' e ''para'', colar embaixo de cada semáforo, passar o dedo na trilha
+      e marcar a casa final.'
+  - min: 7
+    etapa: sistematizacao
+    o_que: 'Roda: ''Quantos semáforos estavam verdes? Onde o robô terminou?'' Comparar com o colega.'
+  - min: 5
+    etapa: encerramento
+    o_que: Cada criança mostra uma carta e diz 'se verde, anda; se vermelho, fica parado'.
+  perguntas_mediadoras:
+  - É verdade que este semáforo está verde? E este?
+  - O que o programa manda fazer quando está vermelho?
+  - Como você descobriu onde o robô termina?
+  adaptacoes:
+  - 'Sem recorte (arquivo ''Cartas reutilizáveis''): cartas ''anda'' e ''para'' em cartão levantadas na roda.'
+  - 'Baixa visão/daltonismo: ✓ e barra nas luzes e posição fixa (verde embaixo).'
+  - 'Menos desafio: 3 semáforos (cobrir os 3 últimos).'
+  - 'Mais desafio: criar a sequência de semáforos para o colega resolver.'
+  avaliacao: 'Observação por amostra (5 crianças por aula, em rodízio) em 3 níveis: decide verde/vermelho com ajuda
+    / sozinha / sozinha e diz a regra ''se... então''. Marca a casa final com ajuda / sozinha.'

@@ -1,0 +1,87 @@
+{% import 'macros.html' as m %}
+{% set P = 'Robô Bit na Pré-escola · Guia do professor' %}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{{ kit.produto.titulo }} — Guia do professor</title>
+<style>{{ css }}
+.t{width:100%;border-collapse:collapse;font:600 9.5pt/1.28 var(--fonte-texto);margin:.5mm 0 2mm}
+.t th{background:var(--c-roxo-t);text-align:left;padding:1.6mm 2.5mm;font:800 9pt var(--fonte-texto);color:var(--c-roxo-ink);border:.3mm solid var(--grade)}
+.t td{padding:1.1mm 2.5mm;border:.3mm solid var(--grade);vertical-align:top}
+.t td.min{width:13mm;text-align:center;font:700 10pt var(--fonte-titulo)}
+.t td.et{width:30mm;text-transform:uppercase;font:800 8.5pt var(--fonte-texto);letter-spacing:.04em;color:var(--suave)}
+h2{font:600 12pt var(--fonte-titulo);margin:2.6mm 0 .8mm;color:var(--tinta)}
+p,li{font:600 9.7pt/1.33 var(--fonte-texto);margin:0 0 1mm} ul{margin:0 0 2mm;padding-left:5mm}
+.hab{border-left:1.2mm solid var(--c-roxo);background:var(--c-roxo-t);padding:2mm 3.5mm;border-radius:0 3mm 3mm 0;margin-bottom:2mm;font:600 9.8pt/1.35 var(--fonte-texto)}
+.hab b{color:var(--c-roxo-ink)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.mini{display:flex;flex-direction:column;align-items:center;font:700 9pt/1.3 var(--fonte-texto);color:var(--suave);gap:2.5mm;width:55mm;text-align:center}
+</style></head><body class="{{ pb_class }}">
+{% set pe = kit.produto %}
+
+{# ===== COMO USAR ===== #}
+{% call m.pagina_professor('i', 'Como usar este kit', produto=P, selo='Leia primeiro') %}
+  <p><b>{{ pe.titulo }}</b> traz 4 atividades para crianças de 5 anos, organizadas em 3 aulas curtas. Tudo em papel: sem tela, em linha com a computação desplugada na Educação Infantil.</p>
+  <h2>O que vem no kit</h2>
+  <table class="t"><tr><th>Arquivo</th><th>Para quê</th></tr>
+   <tr><td>Folhas da criança (cor)</td><td>6 páginas: capa (opcional, 1 por turma), 4 atividades e a folha de peças da atividade 4. Imprima as páginas 2 a 6 por criança.</td></tr>
+   <tr><td>Folhas da criança (P&amp;B, economiza tinta)</td><td>Mesmas páginas, sem fundos coloridos.</td></tr>
+   <tr><td>Cartas reutilizáveis</td><td>4 folhas com 1 conjunto de cartas por grupo de 4 crianças (≈5 conjuntos por turma de 20). Imprima em cartão e plastifique: é a versão sem recorte.</td></tr>
+   <tr><td>Guia do professor (este arquivo)</td><td>3 planos de aula, gabaritos, créditos.</td></tr></table>
+  <h2>Antes de imprimir</h2>
+  <ul><li>Imprima em A4, escala 100% (desative “ajustar à página”). Papel 90 g/m² serve; para cartas reutilizáveis use papel cartão.</li>
+  <li><b>Peças em tiras:</b> corte a folha em faixas retas separando as fileiras de cartas (≈10 min por turma). A criança separa e usa as cartas; recorte livre é opcional.</li>
+  <li><b>Sem recorte:</b> use o arquivo “Cartas reutilizáveis”, impresso em cartão e plastificado uma vez (1 conjunto por grupo de 4); a criança coloca as cartas sobre a folha sem colar e você reaproveita.</li>
+  <li>Cada carta tem no mínimo 36 mm de lado. Sobram cartas de propósito (para pensar, não para sobrar por eliminação).</li><li><b>Imprima só na frente da folha.</b> Em frente e verso, as cartas ficam atrás de áreas de atividade e se perdem ao recortar.</li><li>Sobraram cartas? Guarde-as para jogar “Batatinha frita 1, 2, 3” com cartas: a criança levanta “anda” ou “para” conforme o sinal.</li></ul>
+  <h2>Sequência sugerida</h2>
+  <p>Faça as 3 aulas em sequência, uma por semana. O ganho vem da repetição ao longo de várias aulas, não de uma aula solta.</p>
+  <div class="so-professor"><h4>Sobre os tempos e tamanhos</h4><p>Os tempos, o tamanho da grade (3×3) e o número de comandos (4) são prática comum para essa idade, não resultado de estudo. Teste com a sua turma e ajuste.</p></div>
+  <h2>Base legal</h2>
+  <p>Resolução CNE/CEB nº 2/2025, Art. 32, §1º: o currículo da Educação Infantil “deverá incluir: [...] III - a computação desplugada”. Os códigos EI03CO usados vêm do Anexo ao Parecer CNE/CEB nº 2/2022 (BNCC Computação).</p>
+{% endcall %}
+
+{# ===== PLANOS (gerados do kit.yaml) ===== #}
+{% for pl in kit.planos %}
+{% set cods = [] %}{% for aid in pl.atividade_ids %}{% for a in kit.atividades if a.id == aid %}{% for c in a.codigos_bncc %}{% if c not in cods %}{% if cods.append(c) %}{% endif %}{% endif %}{% endfor %}{% endfor %}{% endfor %}
+{% call m.pagina_professor(loop.index, pl.titulo, bncc=cods|join(' · '), produto=P, selo=pl.duracao_min ~ ' min') %}
+  <h2>Habilidades da BNCC Computação (texto oficial)</h2>
+  {% for c in cods %}<div class="hab"><b>{{ c }}</b> — {{ bncc(c).habilidade }}</div>{% endfor %}
+  <div class="duas"><div><h2>O que a criança vai fazer</h2><ul>{% for o in pl.objetivos %}<li>{{ o }}</li>{% endfor %}</ul></div>
+  <div><h2>Material</h2><ul>{% for x in pl.materiais %}<li>{{ x }}</li>{% endfor %}</ul></div></div>
+  <h2>Preparação do professor</h2><p>{{ pl.preparacao }}</p>
+  <h2>Roteiro</h2>
+  <table class="t"><tr><th>min</th><th>momento</th><th>o que acontece</th></tr>
+  {% for e in pl.roteiro %}<tr><td class="min">{{ e.min }}</td><td class="et">{{ {'abertura':'Abertura','desenvolvimento':'Desenvolvimento','sistematizacao':'Sistematização','encerramento':'Encerramento'}[e.etapa] }}</td><td>{{ e.o_que }}</td></tr>{% endfor %}</table>
+  <div class="duas"><div><h2>Perguntas para a conversa</h2><ul>{% for q in pl.perguntas_mediadoras %}<li>{{ q }}</li>{% endfor %}</ul></div>
+  <div><h2>Adaptações</h2><ul>{% for q in pl.adaptacoes %}<li>{{ q }}</li>{% endfor %}</ul></div></div>
+  <h2>Como avaliar</h2><p>{{ pl.avaliacao }}</p>
+{% endcall %}
+{% endfor %}
+
+{# ===== GABARITOS ===== #}
+{% call m.pagina_professor('G', 'Gabaritos', produto=P, selo='Só professor') %}
+  <h2>A1 · Jardim do robô</h2>
+  <div style="display:flex;gap:3mm">{% for r in [['flor','arvore','flor','arvore'],['estrela','flor','estrela','flor'],['arvore','estrela','arvore','estrela']] %}
+    <div style="display:flex;gap:1.5mm;padding:1.5mm;border:.3mm solid var(--grade);border-radius:2mm">{% for n in r %}{{ icone(n, 11) }}{% endfor %}</div>{% endfor %}</div>
+  <p>Cada fileira repete 2 figuras (A B A B). A figura que falta é a que “fecha” o ciclo: peça à criança que diga a regra (“flor, árvore, flor, árvore...”).</p>
+  <h2>A2 · Receita do feijãozinho</h2>
+  <div style="display:flex;gap:2mm;align-items:center">{% for n in ['copo1','copo2','copo3','copo4'] %}{{ icone(n, 17) }}{% if not loop.last %}{{ comando('direita', 5, cor='roxo') }}{% endif %}{% endfor %}</div>
+  <p>Algodão no copo → feijões → regar → broto. A ordem “broto antes do feijão” não é possível: converse sobre o porquê.</p>
+  <h2>A3 · Robô até a bateria — duas soluções de 4 setas</h2>
+  <div style="display:flex;gap:6mm;align-items:flex-start">
+    <div class="mini">{{ grade(3,3,cel=17,robo=(2,0,'N'),meta=(0,2),meta_icone='bateria',obstaculos=[(1,1)],caminho=[(2,0),(1,0),(0,0),(0,1)]) }}cima, cima, direita, direita</div>
+    <div class="mini">{{ grade(3,3,cel=17,robo=(2,0,'N'),meta=(0,2),meta_icone='bateria',obstaculos=[(1,1)],caminho=[(2,0),(2,1),(2,2),(1,2)]) }}direita, direita, cima, cima</div>
+    <div class="mini">{{ grade(3,3,cel=17,robo=(2,0,'N'),meta=(0,2),meta_icone='bateria',obstaculos=[(1,1)],caminho=[(2,0),(1,0),(0,0),(0,1)]) }}Programa com defeito: cima, cima, direita, <b style="color:var(--c-coral-ink)">cima</b> → o robô sai do mapa. Trocar a 4ª carta por “direita”.</div></div>
+  <h2>A4 · Verde anda, vermelho fica</h2>
+  <div style="display:flex;gap:3mm;align-items:center">{% for v in [True, True, False, True, False, True] %}<div class="mini">{{ icone('semaforo_verde' if v else 'semaforo_vermelho', 14) }}{{ comando('direita' if v else 'fim', 9) }}{{ 'anda' if v else 'para' }}</div>{% endfor %}</div>
+  <p>4 semáforos verdes: o programa manda andar 4 casas e o robô termina na <b>casa 4</b> da trilha.</p>
+{% endcall %}
+
+{# ===== CRÉDITOS ===== #}
+{% call m.pagina_professor('©', 'Créditos e licenças', produto=P, selo='') %}
+  <ul>
+   <li><b>BNCC Computação:</b> Anexo ao Parecer CNE/CEB nº 2/2022 (Computação na Educação Básica — Complemento à BNCC), MEC/CNE. Textos das habilidades reproduzidos literalmente.</li>
+   <li><b>Resolução CNE/CEB nº 2/2025</b> (Educação Digital e Midiática), Art. 32.</li>
+   <li><b>Fontes tipográficas</b> (SIL Open Font License 1.1): Fredoka, Nunito e Andika.</li>
+   <li><b>Ilustrações, atividades e textos:</b> originais deste material; vetores desenhados para o kit. Nenhuma imagem gerada por IA e nenhum recurso de terceiros.</li>
+  </ul>
+  <p>Uso: licença de uso em sala de aula pela professora compradora. Não revenda nem redistribua os arquivos.</p>
+{% endcall %}
+</body></html>

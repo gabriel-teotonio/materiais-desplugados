@@ -1,0 +1,590 @@
+{
+ "CD01CD01": {
+  "pagina_pdf": 32,
+  "texto": "Reconhecer as indicações de faixa etária no meio digital e aprender a proteger sua identidade"
+ },
+ "CD01LD01": {
+  "pagina_pdf": 32,
+  "texto": "Reconhecer e explorar tecnologias digitais"
+ },
+ "CD01TS01": {
+  "pagina_pdf": 32,
+  "texto": "Identificar a presença da tecnologia no cotidiano"
+ },
+ "CD02CD01": {
+  "pagina_pdf": 38,
+  "texto": "Reconhecer e analisar a apropriação da tecnologia pela família e pelos alunos no dia a dia"
+ },
+ "CD02CD02": {
+  "pagina_pdf": 38,
+  "texto": "Analisar trilhas de impressões em meio digital e reconhecer os riscos do compartilhamento de informações pessoais"
+ },
+ "CD02LD01": {
+  "pagina_pdf": 37,
+  "texto": "Interagir com as diferentes mídias"
+ },
+ "CD02LD02": {
+  "pagina_pdf": 37,
+  "texto": "Produzir textos curtos em meio digital"
+ },
+ "CD02TS01": {
+  "pagina_pdf": 39,
+  "texto": "Realizar pesquisas na internet"
+ },
+ "CD03CD01": {
+  "pagina_pdf": 46,
+  "texto": "Apresentar julgamento apropriado quando da navegação em sites diversos"
+ },
+ "CD03CD02": {
+  "pagina_pdf": 47,
+  "texto": "Compreender as trilhas de impressões deixadas em jogos on-line pelas pessoas, bem como os riscos de crimes virtuais envolvidos nessas experiências"
+ },
+ "CD03LD01": {
+  "pagina_pdf": 45,
+  "texto": "Investigar e experimentar novos formatos de leitura da realidade"
+ },
+ "CD03LD02": {
+  "pagina_pdf": 45,
+  "texto": "Pesquisar, acessar e reter informações de diferentes fontes digitais para autoria de documentos"
+ },
+ "CD03LD03": {
+  "pagina_pdf": 46,
+  "texto": "Usar softwares educacionais e recursos educacionais abertos"
+ },
+ "CD03TS01": {
+  "pagina_pdf": 47,
+  "texto": "Relacionar o uso da tecnologia com as questões socioeconômicas, locais e regionais"
+ },
+ "CD04CD01": {
+  "pagina_pdf": 57,
+  "texto": "Demonstrar uma postura apropriada nas atividades de coleta, transferência, guarda e uso de dados, considerando suas fontes"
+ },
+ "CD04CD02": {
+  "pagina_pdf": 58,
+  "texto": "Selecionar e visualizar vídeos disponíveis na internet"
+ },
+ "CD04LD01": {
+  "pagina_pdf": 56,
+  "texto": "Agregar diferentes conhecimentos para explorar linguagens midiáticas"
+ },
+ "CD04LD02": {
+  "pagina_pdf": 56,
+  "texto": "Usar recursos midiáticos para agrupar informações para apresentações"
+ },
+ "CD04LD03": {
+  "pagina_pdf": 57,
+  "texto": "Usar simuladores educacionais"
+ },
+ "CD04TS01": {
+  "pagina_pdf": 58,
+  "texto": "Expressar-se usando tecnologias"
+ },
+ "CD04TS02": {
+  "pagina_pdf": 58,
+  "texto": "Refletir sobre os direitos autorais"
+ },
+ "CD05CD01": {
+  "pagina_pdf": 64,
+  "texto": "Distinguir informações verdaderias e falsas, conteúdos bons dos prejudiciais, e conteúdos confiáveis"
+ },
+ "CD05CD02": {
+  "pagina_pdf": 64,
+  "texto": "Citar fontes e materiais utilizados, levando em consideração o respeito à privacidade dos usuários e as restrições pertinentes"
+ },
+ "CD05CD03": {
+  "pagina_pdf": 64,
+  "texto": "Refletir sobre os jogos on-line e reconhecer os perigos do uso de dados pessoais"
+ },
+ "CD05LD01": {
+  "pagina_pdf": 63,
+  "texto": "Utilizar compactadores de arquivos"
+ },
+ "CD05LD02": {
+  "pagina_pdf": 63,
+  "texto": "Integrar os diferentes formatos de arquivos"
+ },
+ "CD05LD03": {
+  "pagina_pdf": 63,
+  "texto": "Experimentar as mídias digitais e suas convergências"
+ },
+ "CD05TS01": {
+  "pagina_pdf": 65,
+  "texto": "Expressar-se crítica e criativamente na compreensão das mudanças tecnológicas no mundo do trabalho e sobre a evolução da sociedade."
+ },
+ "CD06CD01": {
+  "pagina_pdf": 72,
+  "texto": "Analisar as tomadas de decisão sobre usos da tecnologia e suas relações com a sustentabilidade."
+ },
+ "CD06CD02": {
+  "pagina_pdf": 72,
+  "texto": "Apresentar conduta e linguagem apropriadas ao se comunicar no ambiente digital, respeitando a ética e a diversidade"
+ },
+ "CD06LD01": {
+  "pagina_pdf": 71,
+  "texto": "Aplicar protocolos de segurança e privacidade em ambientes virtuais."
+ },
+ "CD06LD02": {
+  "pagina_pdf": 71,
+  "texto": "Reconhecer o funcionamento de sistemas de informação."
+ },
+ "CD06TS01": {
+  "pagina_pdf": 73,
+  "texto": "Analisar problemas sociais de sua cidade ou estado a partir de ambientes digitais, propondo soluções."
+ },
+ "CD06TS02": {
+  "pagina_pdf": 73,
+  "texto": "Comparar sistemas de informação do passado e do presente, considerando questões de sustentabilidade econômica, política e social."
+ },
+ "CD07CD01": {
+  "pagina_pdf": 79,
+  "texto": "Demonstrar empatia sobre opiniões divergentes na web."
+ },
+ "CD07CD02": {
+  "pagina_pdf": 79,
+  "texto": "Identificar e refletir sobre cyberbullying, propondo ações."
+ },
+ "CD07LD01": {
+  "pagina_pdf": 79,
+  "texto": "Documentar e sequenciar tarefas de uma atividade ou projeto."
+ },
+ "CD07TS01": {
+  "pagina_pdf": 80,
+  "texto": "Compreender os impactos ambientais do descarte de peças de computadores e eletrônicos, bem como sua relação com a sustentabilidade de forma mais ampla."
+ },
+ "CD07TS02": {
+  "pagina_pdf": 80,
+  "texto": "Analisar o papel da industrialização e dos avanços tecnológicos e sua relação com as mudanças na sociedade."
+ },
+ "CD08CD01": {
+  "pagina_pdf": 87,
+  "texto": "Compreender e analisar a vivência em redes sociais, em especial sobre as responsabilidades e os perigos dos ambientes virtuais."
+ },
+ "CD08CD02": {
+  "pagina_pdf": 87,
+  "texto": "Distinguir os tipos de dados pessoais que são solicitados em espaços digitais e os riscos associados"
+ },
+ "CD08CD03": {
+  "pagina_pdf": 88,
+  "texto": "Reconhecer e analisar problemas de segurança de dados pessoais associados a crimes cibernéticos"
+ },
+ "CD08LD01": {
+  "pagina_pdf": 86,
+  "texto": "Compartilhar informações por meio de redes sociais."
+ },
+ "CD08LD02": {
+  "pagina_pdf": 86,
+  "texto": "Gerenciar projetos digitais colaborativos usando computação em nuvem"
+ },
+ "CD08TS01": {
+  "pagina_pdf": 89,
+  "texto": "Analisar e refletir sobre as políticas de termos de uso das redes sociais."
+ },
+ "CD08TS02": {
+  "pagina_pdf": 89,
+  "texto": "Avaliar a escolha e o uso de tecnologias pelo ser humano em seu cotidiano"
+ },
+ "CD09CD01": {
+  "pagina_pdf": 95,
+  "texto": "Analisar e refletir sobre o tempo de vivência on-line em jogos, em redes sociais, entre outras plataformas, e as fragilidades relacionadas aos crimes na internet"
+ },
+ "CD09CD02": {
+  "pagina_pdf": 95,
+  "texto": "Compreender o direito digital e suas relações com o cotidiano do universo digital"
+ },
+ "CD09LD01": {
+  "pagina_pdf": 94,
+  "texto": "Criar e manter sites e blogs com conteúdo individual e/ ou coletivo"
+ },
+ "CD09LD02": {
+  "pagina_pdf": 94,
+  "texto": "Produzir animações digitais"
+ },
+ "CD09LD03": {
+  "pagina_pdf": 94,
+  "texto": "Criar documentação, conteúdo e propaganda de uma solução digital"
+ },
+ "CD09TS01": {
+  "pagina_pdf": 96,
+  "texto": "Reconhecer a influência dos avanços tecnológicos no surgimento de novas atividades profissionais"
+ },
+ "CDEICD01": {
+  "pagina_pdf": 27,
+  "texto": "Explorar as diferenças do mundo digital e real"
+ },
+ "CDEILD01": {
+  "pagina_pdf": 27,
+  "texto": "Compreender o conceito de interface"
+ },
+ "CDEITS01": {
+  "pagina_pdf": 27,
+  "texto": "Reconhecer as diferenças entre os objetos dotados ou não de fonte de energia"
+ },
+ "PC01AB01": {
+  "pagina_pdf": 35,
+  "texto": "Compreender que os computadores não têm inteligência e apenas realizam o que é programado"
+ },
+ "PC01AL01": {
+  "pagina_pdf": 35,
+  "texto": "Compreender o conceito de algoritmo como uma sequência de passos ou instruções identificados por meio de símbolos, sinais ou imagens, e entender que eles são executados e verificados por meio da depuração."
+ },
+ "PC01DE01": {
+  "pagina_pdf": 36,
+  "texto": "Exercitar a decomposição, por meio da quebra de atividades rotineiras em diversos passos ou instruções"
+ },
+ "PC01RP01": {
+  "pagina_pdf": 36,
+  "texto": "Identificar os tipos de softwares existentes"
+ },
+ "PC02AB01": {
+  "pagina_pdf": 42,
+  "texto": "Reconhecer os diferentes tipos de dados"
+ },
+ "PC02AL01": {
+  "pagina_pdf": 42,
+  "texto": "Compreender o uso de repetição com número fixo de iterações"
+ },
+ "PC02AL02": {
+  "pagina_pdf": 43,
+  "texto": "Escrever algoritmos simples em português estruturado"
+ },
+ "PC02AL03": {
+  "pagina_pdf": 43,
+  "texto": "Compreender o que são operações relacionais"
+ },
+ "PC02DE01": {
+  "pagina_pdf": 44,
+  "texto": "Decompor, identificar e explicar a função das partes e sensores encontrados em dispositivos digitais e seus usos em algoritmos"
+ },
+ "PC02RP01": {
+  "pagina_pdf": 44,
+  "texto": "Identificar, entender e explicar em que situações o computador pode ou não ser utilizado para solucionar um problema"
+ },
+ "PC03AB01": {
+  "pagina_pdf": 51,
+  "texto": "Compreender a distinção entre dado e informação, representando-os de maneiras alternativas (números, instruções ou imagem)"
+ },
+ "PC03AB02": {
+  "pagina_pdf": 51,
+  "texto": "Entender que o computador utiliza números binários para representar todos os dados"
+ },
+ "PC03AB03": {
+  "pagina_pdf": 52,
+  "texto": "Criar diagramas/fluxogramas para expressar soluções de um problema ou facilitar sua compreensão"
+ },
+ "PC03AL01": {
+  "pagina_pdf": 52,
+  "texto": "Descrever os algoritmos de operações aritméticas simples sua compreensão"
+ },
+ "PC03AL02": {
+  "pagina_pdf": 53,
+  "texto": "Compreender o conceito de variável e usar algoritmos para modificar seus valores"
+ },
+ "PC03DE01": {
+  "pagina_pdf": 53,
+  "texto": "Decompor um algoritmo em processos menores para representação em diagramas (vide PC03AB03)"
+ },
+ "PC03RP01": {
+  "pagina_pdf": 54,
+  "texto": "Identificar e propor novas maneiras de interação ou interface (entrada e saída) em dispositivos computacionais"
+ },
+ "PC03RP02": {
+  "pagina_pdf": 55,
+  "texto": "Prever o resultado de algoritmos e identificar padrões de entrada/saída"
+ },
+ "PC04AB01": {
+  "pagina_pdf": 61,
+  "texto": "Entender que cada letra, número ou símbolo é representado por um padrão de caracteres"
+ },
+ "PC04AB02": {
+  "pagina_pdf": 61,
+  "texto": "Compreender que dados podem ser estruturados em tabelas para torná-los úteis e mais fáceis de manipular"
+ },
+ "PC04AL01": {
+  "pagina_pdf": 61,
+  "texto": "Executar algoritmos simples, em português estruturado, que contenham decisões que utilizam operadores relacionais e lógicos"
+ },
+ "PC04AL02": {
+  "pagina_pdf": 62,
+  "texto": "Compreender o conceito de vetores e matrizes bidimensionais"
+ },
+ "PC04DE01": {
+  "pagina_pdf": 62,
+  "texto": "Classificar dispositivos digitais de acordo com suas características, usos ou funcionalidades"
+ },
+ "PC04RP01": {
+  "pagina_pdf": 62,
+  "texto": "Identificar semelhanças e diferenças em situações que se repetem e aplicar iteração em um conjunto de passos ou instruções."
+ },
+ "PC05AB01": {
+  "pagina_pdf": 68,
+  "texto": "Conhecer representações concretas para listas, filas e pilhas"
+ },
+ "PC05AB02": {
+  "pagina_pdf": 69,
+  "texto": "Entender que alguns problemas não podem ser resolvidos com computadores"
+ },
+ "PC05AL01": {
+  "pagina_pdf": 69,
+  "texto": "Conhecer e utilizar algoritmos com repetições"
+ },
+ "PC05DE01": {
+  "pagina_pdf": 70,
+  "texto": "Identificar e decompor operandos, operações e prioridades em expressões aritmética"
+ },
+ "PC05RP01": {
+  "pagina_pdf": 70,
+  "texto": "Reconhecer um padrão em um algoritmo e converter em uma função sem retorno"
+ },
+ "PC06AB01": {
+  "pagina_pdf": 76,
+  "texto": "Interpretar um algoritmo em pseudolinguagem e transpor para uma linguagem de programação visual e vice-versa"
+ },
+ "PC06AL01": {
+  "pagina_pdf": 76,
+  "texto": "Experienciar e construir algoritmos com desvios condicionais utilizando uma linguagem de programação visual (blocos)"
+ },
+ "PC06AL02": {
+  "pagina_pdf": 77,
+  "texto": "Encontrar e solucionar problemas em programas (depurar) utilizando uma linguagem de programação visual (blocos)"
+ },
+ "PC06DE01": {
+  "pagina_pdf": 77,
+  "texto": "Identificar e categorizar elementos que compõem a interface de um ambiente de programação visual (menus, botões, painéis etc.)"
+ },
+ "PC06RP01": {
+  "pagina_pdf": 78,
+  "texto": "Identificar padrões de instruções que se repetem em um algoritmo e utilizar um módulo ou função para representar estas instruções"
+ },
+ "PC07AB01": {
+  "pagina_pdf": 83,
+  "texto": "Conhecer o conceito de grafo e identificar instâncias do mundo real e digital que podem ser representadas por um grafo"
+ },
+ "PC07AB02": {
+  "pagina_pdf": 83,
+  "texto": "Identificar o uso da recursão nas diferentes áreas (artes, literatura, matemática etc.)"
+ },
+ "PC07AL01": {
+  "pagina_pdf": 84,
+  "texto": "Experienciar e construir diferentes algoritmos com repetições, utilizando uma linguagem de programação textual, identificando as semelhanças com a linguagem de programação visual (blocos)"
+ },
+ "PC07DE01": {
+  "pagina_pdf": 84,
+  "texto": "Compreender que a automatização de um problema é composta pela definição dos dados (representação abstrata da realidade) e do processo (algoritmo)"
+ },
+ "PC07RP01": {
+  "pagina_pdf": 85,
+  "texto": "Identificar elementos que se repetem em diferentes softwares e compreender a modularização ou reuso de algoritmos"
+ },
+ "PC08AB01": {
+  "pagina_pdf": 91,
+  "texto": "Interpretar um algoritmo em linguagem natural e convertê-lo em linguagem de programação"
+ },
+ "PC08AB02": {
+  "pagina_pdf": 91,
+  "texto": "Conhecer os algoritmos de pesquisa em dados"
+ },
+ "PC08AL01": {
+  "pagina_pdf": 92,
+  "texto": "Experimentar a construção de algoritmos de média complexidade utilizando uma linguagem de programação textual"
+ },
+ "PC08AL02": {
+  "pagina_pdf": 92,
+  "texto": "Usar e manipular estruturas de dados diversas"
+ },
+ "PC08DE01": {
+  "pagina_pdf": 93,
+  "texto": "Compreender o conceito de execução concorrente e paralelela, identificando algoritmos que podem ser executadas simultaneamente"
+ },
+ "PC08RP01": {
+  "pagina_pdf": 93,
+  "texto": "Entender a importância da identificação de padões (redundâncias) para a compressão de dados"
+ },
+ "PC09AB01": {
+  "pagina_pdf": 98,
+  "texto": "Compreender e identificar em um algoritmo a necessidade de utilizar a recursividade para solucionar um problema"
+ },
+ "PC09AL01": {
+  "pagina_pdf": 98,
+  "texto": "Desenvolver algoritmos que utilizem recursão, compreendendo os efeitos do escopo de uma variável"
+ },
+ "PC09DE01": {
+  "pagina_pdf": 99,
+  "texto": "Compreender o que são programas modulares e por que incentivar sua reusabilidade, inclusive utilizando orientação a objetos"
+ },
+ "PC09RP01": {
+  "pagina_pdf": 99,
+  "texto": "Compreender que existem diferentes linguagens de programação e encontrar elementos comuns entre elas"
+ },
+ "PCEIAB01": {
+  "pagina_pdf": 30,
+  "texto": "Identificar informações importantes e descartar informações irrelevantes"
+ },
+ "PCEIAL01": {
+  "pagina_pdf": 30,
+  "texto": "Compreender o conceito de algoritmo como uma sequência de passos ou instruções, percebendo que existem diferentes algoritmos para resolver um mesmo problema"
+ },
+ "PCEIDE01": {
+  "pagina_pdf": 31,
+  "texto": "Compreender o conceito de decomposição utilizando brinquedos"
+ },
+ "PCEIRP01": {
+  "pagina_pdf": 31,
+  "texto": "Identificar padrões em um conjunto de objetos ou sons"
+ },
+ "TD01CR01": {
+  "pagina_pdf": 34,
+  "texto": "Utilizar a internet para acessar informações"
+ },
+ "TD01HS01": {
+  "pagina_pdf": 33,
+  "texto": "Compreender os conceitos de hardware e software"
+ },
+ "TD01RD01": {
+  "pagina_pdf": 33,
+  "texto": "Classificar objetos que contêm códigos usando diferentes critérios"
+ },
+ "TD02CR01": {
+  "pagina_pdf": 41,
+  "texto": "Compreender o funcionamento de um mecanismo de busca da internet"
+ },
+ "TD02HS01": {
+  "pagina_pdf": 40,
+  "texto": "Compreender o conceito de periférico como dispositivo de hardware"
+ },
+ "TD02HS02": {
+  "pagina_pdf": 40,
+  "texto": "Compreender o conceito de aplicativos como diferentes tipos de software"
+ },
+ "TD02RD01": {
+  "pagina_pdf": 39,
+  "texto": "Construir um sistema de representação de informações"
+ },
+ "TD03CR01": {
+  "pagina_pdf": 50,
+  "texto": "Compreender a diferença entre redes sem fio e cabeadas quanto ao tráfego de informações"
+ },
+ "TD03CR02": {
+  "pagina_pdf": 50,
+  "texto": "Compreender noções sobre a formação das URLs (endereços de internet)"
+ },
+ "TD03HS01": {
+  "pagina_pdf": 49,
+  "texto": "Identificar os componentes de um dispositivo computacional classificando-os em entrada, processamento e saída"
+ },
+ "TD03HS02": {
+  "pagina_pdf": 49,
+  "texto": "Identificar a presença de memória nos dispositivos computacionais"
+ },
+ "TD03RD01": {
+  "pagina_pdf": 48,
+  "texto": "Caracterizar diferentes formatos de informação: número, texto, imagem, áudio e vídeo"
+ },
+ "TD03RD02": {
+  "pagina_pdf": 48,
+  "texto": "Compreender o conceito de arquivo"
+ },
+ "TD04CR01": {
+  "pagina_pdf": 60,
+  "texto": "Compreender o tráfego de informações e o conceito de largura de banda"
+ },
+ "TD04HS01": {
+  "pagina_pdf": 60,
+  "texto": "Identificar componentes fundamentais do computador: Processador e Memória"
+ },
+ "TD04HS02": {
+  "pagina_pdf": 60,
+  "texto": "Distinguir memória volátil (RAM) e memória persistente"
+ },
+ "TD04RD01": {
+  "pagina_pdf": 59,
+  "texto": "Conhecer o sistema de numeração binário"
+ },
+ "TD04RD02": {
+  "pagina_pdf": 59,
+  "texto": "Compreender o conceito de bit e byte"
+ },
+ "TD04RD03": {
+  "pagina_pdf": 59,
+  "texto": "Compreender que as informações digtais são representadas em bytes"
+ },
+ "TD05CR01": {
+  "pagina_pdf": 66,
+  "texto": "Realizar pesquisas avançadas na internet"
+ },
+ "TD05CR02": {
+  "pagina_pdf": 67,
+  "texto": "Compreender os critérios de ordenação dos resultados de buscadores da internet"
+ },
+ "TD05HS01": {
+  "pagina_pdf": 66,
+  "texto": "Conhecer sistemas operacionais"
+ },
+ "TD05RD01": {
+  "pagina_pdf": 65,
+  "texto": "Conhecer as medidas usuais de informação digital (byte, Kilobyte, Megabyte, Terabyte)"
+ },
+ "TD06CR01": {
+  "pagina_pdf": 75,
+  "texto": "Compreender fundamentos básicos do funcionamento da internet"
+ },
+ "TD06HS01": {
+  "pagina_pdf": 74,
+  "texto": "Conhecer a arquitetura básica de um computador"
+ },
+ "TD06RD01": {
+  "pagina_pdf": 74,
+  "texto": "Comparar diferentes formas de entrada de dados por dispositivos computacionais"
+ },
+ "TD07CR01": {
+  "pagina_pdf": 82,
+  "texto": "Conhecer diferentes serviços oferecidos na internet"
+ },
+ "TD07HS01": {
+  "pagina_pdf": 81,
+  "texto": "Compreender princípios básicos da interação humano-computador"
+ },
+ "TD07HS02": {
+  "pagina_pdf": 81,
+  "texto": "Compreender o conceito de interface gráfica do usuário"
+ },
+ "TD07RD01": {
+  "pagina_pdf": 81,
+  "texto": "Compreender o conceito de banco de dados e os fundamentos da organização da informação em bancos de dados e planilhas"
+ },
+ "TD08CR01": {
+  "pagina_pdf": 90,
+  "texto": "Compreender o conceito de computação em nuvem e armazenamento de dados em nuvem"
+ },
+ "TD08HS01": {
+  "pagina_pdf": 90,
+  "texto": "Compreender as diferentes etapas da transformação de um programa em linguagem de máquina"
+ },
+ "TD08RD01": {
+  "pagina_pdf": 90,
+  "texto": "Realizar consultas e/ou aplicar filtros em tabelas de bancos de dados e/ou planilhas"
+ },
+ "TD09CR01": {
+  "pagina_pdf": 97,
+  "texto": "Compreender o conceito de criptografia e sua aplicação para segurança no tráfego de informações em redes"
+ },
+ "TD09HS01": {
+  "pagina_pdf": 97,
+  "texto": "Produzir animações a partir da sobreposição de imagens"
+ },
+ "TD09RD01": {
+  "pagina_pdf": 96,
+  "texto": "Compreender fundamentos do armazenamento e da compressão de imagens"
+ },
+ "TDEICR01": {
+  "pagina_pdf": 29,
+  "texto": "Compreender os conceitos de internet e de transmissão de dados entre máquinas"
+ },
+ "TDEIHS01": {
+  "pagina_pdf": 28,
+  "texto": "Compreender o conceito de computador e identificar dispositivos que são computadores"
+ },
+ "TDEIRD01": {
+  "pagina_pdf": 28,
+  "texto": "Identificar e discutir a presença de códigos em objetos do cotidiano"
+ }
+}
