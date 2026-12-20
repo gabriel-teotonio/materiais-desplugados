@@ -93,6 +93,11 @@ for nome, (html, paginas, esperado_rc) in casos.items():
     r = run(SK / "scripts" / "build_pdf.py", src, "--out", T / f"{nome}.pdf", "--qa", "--paginas", paginas)
     checa(f"QA {'aprova' if esperado_rc == 0 else 'reprova'}: {nome}", (r.returncode != 0) == bool(esperado_rc), r.stdout[-300:] + r.stderr[-200:])
 
+print("== Codex: agentes e skill")
+r = run(SK / "scripts" / "sync_codex_agents.py", "--check"); checa("agentes .codex/agents em sincronia com .claude/agents", r.returncode == 0, r.stdout[-200:] + r.stderr[-200:])
+_root = SK.parents[2]
+checa("symlink .agents/skills/material-desplugado aponta para a skill", (_root / ".agents/skills/material-desplugado/SKILL.md").exists())
+checa("AGENTS.md existe", (_root / "AGENTS.md").exists())
 print("== kitlib: todos os ícones e comandos renderizam")
 sys.path.insert(0, str(SK / "scripts"))
 import kitlib as k

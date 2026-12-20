@@ -13,3 +13,6 @@ robótica desplugada, pensamento computacional, mundo digital e cultura digital,
 
 Licenças: fontes tipográficas sob SIL OFL 1.1 (`assets/fonts/*/OFL.txt`). Textos oficiais da BNCC Computação reproduzidos literalmente com fonte citada.
 Atenção: o conteúdo do kit piloto é produto à venda — mantenha o repositório privado se não quiser distribuí-lo.
+
+## Codex (OpenAI)
+Funciona também no Codex: `AGENTS.md` (instruções do repo), skill em `.agents/skills/material-desplugado` (symlink para `.claude/skills/...`) e subagentes em `.codex/agents/*.toml` — **gerados** a partir de `.claude/agents/*.md` com `python3 -I .claude/skills/material-desplugado/scripts/sync_codex_agents.py` (o `selftest.py` confere a sincronia). No Codex, peça o subagente pelo nome (ex.: `revisor_bncc`). Limite: o Codex não restringe ferramentas por agente; para auditoria somente leitura use `--sandbox read-only`.
